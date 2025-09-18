@@ -1,0 +1,10 @@
+services:
+  doorbell-webhook:
+    build: .
+    container_name: doorbell-webhook
+    restart: unless-stopped
+    privileged: true           # required for GPIO access
+    devices:
+      - "/dev/gpiomem:/dev/gpiomem"   # safer than full /dev access
+    env_file:
+      - .env
