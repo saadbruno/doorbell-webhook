@@ -16,6 +16,8 @@ Here's how it's all connected:
 
 ![Hardware Setup Diagram](setup.jpg)
 
+If your home intercom runs in AC, you might need a full [bridge rectifier](https://www.youtube.com/watch?v=9dtPEk73X9U)
+
 ## Software Setup
 
 - Create a Telegram bot ([More info here](https://core.telegram.org/bots/tutorial))
